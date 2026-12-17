@@ -1,0 +1,21 @@
+{
+  "name": "Fortis — Privacy-First Password Security",
+  "short_name": "Fortis",
+  "description": "Free, privacy-first cryptographic password generator, Diceware passphrase generator, and local password security analyzer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070B",
+  "theme_color": "#8CB2D8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

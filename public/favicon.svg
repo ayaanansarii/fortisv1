@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Fortis shield emblem">
+  <rect width="64" height="64" rx="14" fill="#060B14"/>
+  <path d="M32 10L52 18.5V33.5C52 45.2 43.2 53.8 32 57C20.8 53.8 12 45.2 12 33.5V18.5L32 10Z" fill="#0F1C30" stroke="#E2EEFA" stroke-width="3"/>
+  <path d="M32 10V57C43.2 53.8 52 45.2 52 33.5V18.5L32 10Z" fill="#7DA8D6" fill-opacity="0.24"/>
+  <path d="M32 19L43 23.8V32.8C43 39.8 38.1 45 32 47.2C25.9 45 21 39.8 21 32.8V23.8L32 19Z" fill="#7DA8D6"/>
+</svg>
